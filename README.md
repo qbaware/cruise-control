@@ -117,7 +117,7 @@ Control). The metrics reporter periodically samples the Kafka raw metrics on the
 metrics (e.g when topic bytes-in is higher than broker bytes-in), so first few windows may not have enough valid partitions.
 
 ### Running in a Container ###
-Build the image with `docker build -t cruise-control .` and run it with your own configuration mounted at `/cc/config`.
+Build the image with `docker build -t cruise-control .` and run it with your own configuration at `/cc/config`.
 The image contains no Cruise Control configuration.
 See [docker/README.md](docker/README.md) for the required files and supported environment variables.
 
